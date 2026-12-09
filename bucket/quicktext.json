@@ -1,5 +1,5 @@
 {
-    "version": "1.1.4",
+    "version": "1.1.5",
     "description": "Windows tray snippet manager and text expander — recall by pinyin or abbreviation, paste at the cursor.",
     "homepage": "https://github.com/rockyflux/QuickText",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rockyflux/QuickText/releases/download/v1.1.4/QuickText-v1.1.4-win-x64.zip",
-            "hash": "a69799effbdfed7b8a4fbe326667c0ed03115cc89f549a9eb47881156058b286"
+            "url": "https://github.com/rockyflux/QuickText/releases/download/v1.1.5/QuickText-v1.1.5-win-x64.zip",
+            "hash": "a8020f232d305afe606d681c86b25d31ef1a15bfdff9ef7efca8a231032bedd0"
         }
     },
     "bin": "QuickText.exe",
