@@ -1,0 +1,37 @@
+{
+    "version": "1.1.4",
+    "description": "Windows tray snippet manager and text expander — recall by pinyin or abbreviation, paste at the cursor.",
+    "homepage": "https://github.com/rockyflux/QuickText",
+    "license": "MIT",
+    "notes": [
+        "Settings and library default to %APPDATA%\\QuickText and Documents\\QuickText (installed mode).",
+        "Do not add a QuickText.portable marker beside the Scoop install — that would pin data under the versioned app folder."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/rockyflux/QuickText/releases/download/v1.1.4/QuickText-v1.1.4-win-x64.zip",
+            "hash": "a69799effbdfed7b8a4fbe326667c0ed03115cc89f549a9eb47881156058b286"
+        }
+    },
+    "bin": "QuickText.exe",
+    "shortcuts": [
+        [
+            "QuickText.exe",
+            "QuickText"
+        ]
+    ],
+    "pre_uninstall": "Stop-Process -Name 'QuickText' -ErrorAction SilentlyContinue",
+    "checkver": {
+        "github": "https://github.com/rockyflux/QuickText"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/rockyflux/QuickText/releases/download/v$version/QuickText-v$version-win-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
